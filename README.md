@@ -15,7 +15,7 @@ Know what's serious. Know what to do.
 ![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-**[Open the live app](https://home-guardian.vercel.app)**
+**[Open the live app](https://homeguardian.dev)**
 
 </div>
 
@@ -170,6 +170,6 @@ public/manifest.json    PWA manifest and icons
 ## Made by
 
 **Abdullah Zeshan**, a solo build.
-[LinkedIn](https://linkedin.com/in/abdullah-zeshan-4706a02a3) · [GitHub](https://github.com/abdullah-zeshan) · [Portfolio](https://abdullahzeshan.site)
+[LinkedIn](https://linkedin.com/in/abdullah-zeshan1) · [GitHub](https://github.com/abdullah-zeshan) · [Portfolio](https://abdullahzeshan.site)
 
 <div align="center"><sub>A house should come with an explanation. Most don't.</sub></div>
