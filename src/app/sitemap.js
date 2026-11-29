@@ -1,22 +1,22 @@
 export default function sitemap() {
   return [
     {
-      url: "https://home-guardian.vercel.app",
+      url: "https://homeguardian.dev",
       lastModified: new Date(),
       priority: 1,
     },
     {
-      url: "https://home-guardian.vercel.app/emergency",
+      url: "https://homeguardian.dev/emergency",
       lastModified: new Date(),
       priority: 0.8,
     },
     {
-      url: "https://home-guardian.vercel.app/report",
+      url: "https://homeguardian.dev/report",
       lastModified: new Date(),
       priority: 0.8,
     },
     {
-      url: "https://home-guardian.vercel.app/create-report",
+      url: "https://homeguardian.dev/create-report",
       lastModified: new Date(),
       priority: 0.8,
     },
