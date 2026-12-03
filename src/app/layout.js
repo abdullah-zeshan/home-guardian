@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://homeguardian.dev"),
   title: "Home Guardian",
   description: "Your house, explained. Know what's serious, know what to do.",
   manifest: "/manifest.json",
